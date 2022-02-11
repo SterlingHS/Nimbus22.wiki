@@ -1,1 +1,3 @@
-Welcome to the Nimbus22 wiki!
+Welcome to the Nimbus22 weekly progress...
+
+While called a wiki, here we will find our weekly journal.
